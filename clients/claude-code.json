@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "web-is-wild": {
+      "type": "http",
+      "url": "https://webiswild.com/mcp"
+    }
+  }
+}
