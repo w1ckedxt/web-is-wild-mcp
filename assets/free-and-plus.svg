@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1200" height="560" viewBox="0 0 1200 560"
+     font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#f6f3ef">
+  <title>LUNE puddle reflections with Free and Web Is Wild+</title>
+  <desc>The same question gets two answers. Free gives the agent a title, one sentence and a link. Web Is Wild+ adds four reviewed build steps with sources and credits u/ThePeopleofCX.</desc>
+  <rect width="1200" height="560" fill="#0d0e13"/>
+
+  <g stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M36 37l14 13-14 13" stroke="#ff683b"/>
+    <path d="M55 63h17" stroke="#9fe8dc"/>
+  </g>
+  <text x="96" y="60" font-size="28" font-weight="bold">How did they make the puddle reflections in LUNE?</text>
+
+  <!-- A crescent and its reflection above the two terminals. -->
+  <g fill="#9fe8dc">
+    <path d="M1092 16a21 21 0 1 0 23 25 19 19 0 0 1-23-25Z"/>
+    <path d="M1127 19q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9Z" fill="#ff683b"/>
+    <circle cx="1051" cy="34" r="2"/>
+    <circle cx="1149" cy="49" r="2"/>
+    <g fill="none" stroke-width="3" stroke-linecap="round">
+      <path d="M1018 63h147m-130 9h31m60 0h24m-90 9h16m36 0h9" stroke="#2a2e3b"/>
+      <path d="M1065 63h55m-43 9h32m-24 9h13" stroke="#9fe8dc"/>
+    </g>
+  </g>
+
+  <g stroke="#2a2e3b" stroke-width="1" fill="#15171f">
+    <rect x="32.5" y="100.5" width="555" height="427" rx="14"/>
+    <rect x="612.5" y="100.5" width="555" height="427" rx="14"/>
+    <path d="M33 164.5h554m26 0h554M64 460.5h492m88 0h492" fill="none"/>
+  </g>
+
+  <g fill="#ff683b">
+    <circle cx="64" cy="132" r="5"/>
+    <circle cx="82" cy="132" r="5"/>
+    <circle cx="100" cy="132" r="5"/>
+    <text x="124" y="140" font-family="system-ui" font-size="24" font-weight="bold">Free</text>
+  </g>
+  <text x="64" y="238" font-size="36" font-weight="bold">LUNE</text>
+  <text font-size="23">
+    <tspan x="64" y="292">Fly a white butterfly down a</tspan>
+    <tspan x="64" y="330">dreamlike SoHo street across</tspan>
+    <tspan x="64" y="368">three timelines, with a full</tspan>
+    <tspan x="64" y="406">prompt-by-prompt build guide.</tspan>
+  </text>
+  <g fill="#ff683b">
+    <text x="64" y="501" font-size="21">Learn more on Web Is Wild</text>
+    <path d="M408 501l15-15m-14 0h14v14" fill="none" stroke="#ff683b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g fill="#9fe8dc">
+    <circle cx="644" cy="132" r="5"/>
+    <circle cx="662" cy="132" r="5"/>
+    <circle cx="680" cy="132" r="5"/>
+    <text x="704" y="140" font-family="system-ui" font-size="24" font-weight="bold">Web Is Wild+</text>
+  </g>
+  <text x="1136" y="139" text-anchor="end" fill="#a9a7b3" font-size="18">build_notes · lune</text>
+  <g font-size="22">
+    <text x="644" y="202" fill="#9fe8dc">01</text>
+    <text>
+      <tspan x="692" y="202">Check every change from</tspan>
+      <tspan x="692" y="229">the same saved camera</tspan>
+    </text>
+    <text x="644" y="271" fill="#9fe8dc">02</text>
+    <text>
+      <tspan x="692" y="271">Sidestep half a metre</tspan>
+      <tspan x="692" y="298">to test a reflection</tspan>
+    </text>
+    <text x="644" y="340" fill="#9fe8dc">03</text>
+    <text>
+      <tspan x="692" y="340">Save the walking version</tspan>
+      <tspan x="692" y="367">before you add wings</tspan>
+    </text>
+    <text x="644" y="409" fill="#9fe8dc">04</text>
+    <text>
+      <tspan x="692" y="409">Give phones a pixel budget,</tspan>
+      <tspan x="692" y="436">not a fixed resolution</tspan>
+    </text>
+  </g>
+  <text x="644" y="501" font-family="system-ui" font-size="18" fill="#a9a7b3">Each step names its source. Credit: u/ThePeopleofCX.</text>
+</svg>
