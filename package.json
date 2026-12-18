@@ -1,0 +1,41 @@
+{
+  "name": "webiswild",
+  "version": "1.0.0",
+  "description": "Connect the Web Is Wild MCP server to Claude Code and Codex with one line: npx webiswild",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "claude",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "game-development",
+    "gamedev",
+    "three.js",
+    "webgpu",
+    "browser-games",
+    "creative-coding"
+  ],
+  "homepage": "https://webiswild.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/w1ckedxt/web-is-wild-mcp.git"
+  },
+  "author": "Web Is Wild (https://webiswild.com)",
+  "type": "module",
+  "bin": {
+    "webiswild": "bin/webiswild.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "mcpName": "com.webiswild/web-is-wild"
+}
