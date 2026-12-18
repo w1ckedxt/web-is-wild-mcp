@@ -10,7 +10,29 @@ Ask your coding agent for a creative project that feels like the one you’re bu
 A 3D bar you can walk around, with warm wood, soft lighting and a working jukebox.<br>
 [Learn more on Web Is Wild](https://webiswild.com/play/cheers-bar)
 
-**[Open the page and try a search](https://webiswild.com/mcp)** · [Connect an agent](#connect-an-agent) · [Web Is Wild+](#web-is-wild-plus) · [Run the example](#run-the-example)
+**[Open the page and try a search](https://webiswild.com/mcp)** · [One line](#one-line) · [Connect an agent](#connect-an-agent) · [Web Is Wild+](#web-is-wild-plus) · [Run the example](#run-the-example)
+
+## One line
+
+With Node.js 18 or newer:
+
+```sh
+npx webiswild
+```
+
+It looks for Claude Code and Codex on your computer and shows the command it will run for each one. Nothing changes until you answer yes. Then it runs that agent’s own `mcp add` command and shows what the agent says. An agent that already has Web Is Wild is left alone. If neither agent is installed, you get the address and the VS Code entry.
+
+To see whether an agent has the server already, webiswild asks it with `claude mcp get web-is-wild` or `codex mcp get web-is-wild`. Claude Code may test the connection while it answers. The installer itself does not read, write or delete your files, sends nothing over the network and collects nothing. It uses no shell and has no dependencies. Read the [source](lib/webiswild.mjs).
+
+| Flag | What it does |
+| --- | --- |
+| `--yes` | Runs the commands without asking. |
+| `--print` | Prints the commands and the VS Code entry. Changes nothing. |
+| `--all-projects` | Adds it to Claude Code for every project, not only the folder you are in. Codex always uses it in every project. |
+| `--login` | Signs in for [Web Is Wild+](#web-is-wild-plus) afterwards. |
+| `--help`, `--version` | Shows the help or the version. |
+
+Without a terminal, for example when an agent runs it for you, it only prints, unless you add `--yes`.
 
 ## Connect an agent
 
@@ -21,6 +43,14 @@ https://webiswild.com/mcp
 ```
 
 That address is also the page: open it in a browser to see what the server does and to try a search.
+
+### Claude Code and Codex in one line
+
+```sh
+npx webiswild
+```
+
+It asks first, then runs the commands below for you. [What it does](#one-line)
 
 ### Codex
 
@@ -85,6 +115,8 @@ claude mcp login web-is-wild
 ```sh
 codex mcp login web-is-wild
 ```
+
+Or run `npx webiswild --login`: it adds the server where it is missing and signs in on each agent it finds.
 
 Your browser opens a sign-in page. Approve the connection, then start a fresh session. Other clients can choose OAuth with automatic client registration, or use a personal key from the [library](https://webiswild.com/library).
 
