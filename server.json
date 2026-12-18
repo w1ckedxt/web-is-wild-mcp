@@ -3,9 +3,25 @@
   "name": "com.webiswild/web-is-wild",
   "title": "Web Is Wild MCP",
   "description": "Find games, 3D worlds, films and tools by mood, mechanic or idea. Get a short preview and a link.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "websiteUrl": "https://webiswild.com/mcp",
-  "repository": {"url":"https://github.com/w1ckedxt/web-is-wild-mcp","source":"github"},
-  "icons": [{"src":"https://webiswild.com/icon-512.png","mimeType":"image/png","sizes":["512x512"]}],
-  "remotes": [{"type":"streamable-http","url":"https://webiswild.com/mcp"}]
+  "repository": {
+    "url": "https://github.com/w1ckedxt/web-is-wild-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://webiswild.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://webiswild.com/mcp"
+    }
+  ]
 }
