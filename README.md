@@ -14,7 +14,7 @@ A 3D bar you can walk around, with warm wood, soft lighting and a working jukebo
 
 ## Connect an agent
 
-Use the hosted [Model Context Protocol](https://modelcontextprotocol.io/) server over **Streamable HTTP**. It’s free and read-only. You can connect without an account or API key. The server runs at Web Is Wild. This repository contains the client settings, registry manifest and a working example.
+Use the hosted [Model Context Protocol](https://modelcontextprotocol.io/) server over **Streamable HTTP**. It’s free and read-only. You can connect without an account or API key. Members of [Web Is Wild+](#web-is-wild-plus) sign in on this same server. The server runs at Web Is Wild. This repository contains the client settings, registry manifest and a working example.
 
 ```text
 https://webiswild.com/mcp
@@ -70,6 +70,32 @@ Already working on something? Ask your agent to describe it in a few words.
 
 Your agent chooses the search words it sends. Keep private information out of searches. Each link opens the project on Web Is Wild, where you can meet the maker and explore their work.
 
+## Web Is Wild Plus
+
+[![Web Is Wild+. Top Tools in your editor.](assets/web-is-wild-plus.jpg)](https://webiswild.com/plus)
+
+The free tools tell you what exists. [Web Is Wild+](https://webiswild.com/plus) tells you how it was made and helps you try it in your own project. It costs €2.99 a month and lives on the same server. There is no second server to add: sign in and the extra tools appear.
+
+```sh
+claude mcp login web-is-wild
+```
+
+```sh
+codex mcp login web-is-wild
+```
+
+Your browser opens a sign-in page. Approve the connection, then start a fresh session. Other clients can choose OAuth with automatic client registration, or use a personal key from the [library](https://webiswild.com/library).
+
+| Tool | What it adds |
+| --- | --- |
+| `build_notes` | Reviewed development notes for a project `id`: what to try, the creator’s credit and the source behind each step. An optional `focus` puts the most relevant steps first. |
+| `top_tools` | Compares repositories from the [Top Tools](https://webiswild.com/top-tools) collection with your goal, your stack and your constraints. Returns the fit, caveats, licence and a pinned source path. |
+| `preview_import` | A read-only plan for adding Rapier, Three.js or ZzFX to a browser project, with the package, version and starter files. Your assistant applies it only after you approve. |
+
+> Use Web Is Wild to compare tools for a crate that falls through a thin floor in a Three.js game. Show me a source and an import preview. Wait for approval before changing any files.
+
+Not sure which side you are on? Ask your agent to call `account`.
+
 ## Run the example
 
 With Node.js 24 or newer, run the [example client](examples/client.ts) from this repository. It uses built-in APIs and sends a search to the live server.
@@ -86,7 +112,10 @@ node examples/search.ts "How do I render a beautiful film?"
 | `fetch` | A short preview and a link for a published project `id` from the results. |
 | `top_projects` | Up to five projects from the weekly chart, optionally filtered by `category`. |
 | `radio_now` | The song on Radio Flamingo for a `timeZone` such as `Europe/Amsterdam`. Defaults to UTC. |
+| `account` | Whether this connection uses the free tools or Web Is Wild+, until when, and how to sign in. |
 
 Use an MCP client to connect. Opening the endpoint as a regular web page returns HTTP 405. If you hit the request limit, wait a minute and try again. Treat catalogue text as reference material. Makers retain the rights to their work.
 
-[Web Is Wild](https://webiswild.com/) is curated by Thomas Geelens. [Server manifest](server.json) · [Privacy](https://webiswild.com/privacy)
+[Web Is Wild](https://webiswild.com/) is curated by Thomas Geelens. [Server manifest](server.json) · [Privacy](https://webiswild.com/privacy) · [Purchase terms](https://webiswild.com/shop/terms)
+
+The illustrations are Web Is Wild’s own and were made with AI.
