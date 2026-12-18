@@ -214,4 +214,4 @@ If you hit the request limit, wait a minute and try again. Treat catalogue text 
 
 [Web Is Wild](https://webiswild.com/) is curated by Thomas Geelens. [Server manifest](server.json) · [Privacy](https://webiswild.com/privacy) · [Purchase terms](https://webiswild.com/shop/terms)
 
-The illustrations are Web Is Wild’s own and were made with AI.
+The code in this repository is [MIT licensed](LICENSE). The Web Is Wild name, the logo, the illustrations and the project cards are not part of that licence. The illustrations are Web Is Wild’s own and were made with AI. Each project card belongs with its maker’s project.

@@ -2,6 +2,7 @@
   "name": "webiswild",
   "version": "1.0.0",
   "description": "Connect the Web Is Wild MCP server to Claude Code and Codex with one line: npx webiswild",
+  "license": "MIT",
   "keywords": [
     "mcp",
     "model-context-protocol",
