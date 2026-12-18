@@ -1,4 +1,4 @@
-[![Web Is Wild MCP. Find creative projects from your coding agent.](assets/web-is-wild-mcp.jpg)](https://webiswild.com/agents)
+[![Web Is Wild MCP. Find creative projects from your coding agent.](assets/web-is-wild-mcp.jpg)](https://webiswild.com/mcp)
 
 # Web Is Wild MCP
 
@@ -10,7 +10,7 @@ Ask your coding agent for a creative project that feels like the one you’re bu
 A 3D bar you can walk around, with warm wood, soft lighting and a working jukebox.<br>
 [Learn more on Web Is Wild](https://webiswild.com/play/cheers-bar)
 
-**[Try a search in your browser](https://webiswild.com/agents)** · [Connect an agent](#connect-an-agent) · [Run the example](#run-the-example)
+**[Open the page and try a search](https://webiswild.com/mcp)** · [Connect an agent](#connect-an-agent) · [Web Is Wild+](#web-is-wild-plus) · [Run the example](#run-the-example)
 
 ## Connect an agent
 
@@ -19,6 +19,8 @@ Use the hosted [Model Context Protocol](https://modelcontextprotocol.io/) server
 ```text
 https://webiswild.com/mcp
 ```
+
+That address is also the page: open it in a browser to see what the server does and to try a search.
 
 ### Codex
 
@@ -72,9 +74,9 @@ Your agent chooses the search words it sends. Keep private information out of se
 
 ## Web Is Wild Plus
 
-[![Web Is Wild+. Top Tools in your editor.](assets/web-is-wild-plus.jpg)](https://webiswild.com/plus)
+[![Web Is Wild+. Top Tools in your editor.](assets/web-is-wild-plus.jpg)](https://webiswild.com/mcp#plus)
 
-The free tools tell you what exists. [Web Is Wild+](https://webiswild.com/plus) tells you how it was made and helps you try it in your own project. It costs €2.99 a month and lives on the same server. There is no second server to add: sign in and the extra tools appear.
+The free tools tell you what exists. [Web Is Wild+](https://webiswild.com/mcp#plus) tells you how it was made and helps you try it in your own project. It costs €2.99 a month and lives on the same server. There is no second server to add: sign in and the extra tools appear.
 
 ```sh
 claude mcp login web-is-wild
