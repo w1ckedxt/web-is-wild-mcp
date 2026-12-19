@@ -1,8 +1,10 @@
-[![Web Is Wild MCP. Find creative projects from your coding agent.](assets/web-is-wild-mcp.jpg)](https://webiswild.com/mcp)
+[![The most powerful Agentic Creation MCP ever, powered by Web Is Wild](assets/webiswild-mcp.jpg)](https://webiswild.com/mcp)
 
-**Web Is Wild MCP lets your coding agent find projects by mood, game mechanic or camera move.**
+# The most powerful Agentic Creation MCP ever
 
-**[Open the page](https://webiswild.com/mcp)** · [One line](#one-line) · [Connect an agent](#connect-an-agent) · [Web Is Wild+](#web-is-wild-plus) · [Run the example](#run-the-example)
+**Powered by [Web Is Wild](https://webiswild.com).** The AI game development MCP for Claude Code, Codex and Cursor: your coding agent finds real browser games, 3D worlds, films and tools by mood, game mechanic or camera move, and with Web Is Wild+ it gets every build step with its sources.
+
+**[See it fix a real bug](https://webiswild.com/mcp#mcp-proof)** · [One line](#one-line) · [Connect an agent](#connect-an-agent) · [Web Is Wild+](#web-is-wild-plus) · [Run the example](#run-the-example)
 
 ## One line
 

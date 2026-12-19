@@ -1,7 +1,7 @@
 {
   "name": "webiswild",
-  "version": "1.0.0",
-  "description": "Connect the Web Is Wild MCP server to Claude Code and Codex with one line: npx webiswild",
+  "version": "1.0.1",
+  "description": "The most powerful Agentic Creation MCP ever, powered by Web Is Wild. The AI game development MCP for Claude Code, Codex and Cursor, in one line: npx webiswild",
   "license": "MIT",
   "keywords": [
     "mcp",
@@ -16,7 +16,16 @@
     "three.js",
     "webgpu",
     "browser-games",
-    "creative-coding"
+    "creative-coding",
+    "ai-game-development",
+    "agentic-creation",
+    "agentic-ai",
+    "ai-agents",
+    "cursor",
+    "threejs",
+    "game-engine",
+    "procedural-generation",
+    "shaders"
   ],
   "homepage": "https://webiswild.com/mcp",
   "repository": {
