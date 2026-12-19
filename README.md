@@ -2,7 +2,7 @@
 
 # The most powerful Agentic Creation MCP ever
 
-**Powered by [Web Is Wild](https://webiswild.com).** The AI game development MCP for Claude Code, Codex and Cursor: your coding agent finds real browser games, 3D worlds, films and tools by mood, game mechanic or camera move, and with Web Is Wild+ it gets every build step with its sources.
+**Powered by [Web Is Wild](https://webiswild.com), [the library of Agentic Creation](https://webiswild.com/agentic-creation).** The AI game development MCP for Claude Code, Codex and Cursor: your coding agent finds real browser games, 3D worlds, films and tools by mood, game mechanic or camera move, and with Web Is Wild+ it gets every build step with its sources.
 
 **[See it fix a real bug](https://webiswild.com/mcp#mcp-proof)** · [One line](#one-line) · [Connect an agent](#connect-an-agent) · [Web Is Wild+](#web-is-wild-plus) · [Run the example](#run-the-example)
 
@@ -32,7 +32,7 @@ Without a terminal, `webiswild` only prints unless you pass `--yes`. This also a
 
 ## Working on ...?
 
-Web Is Wild searches a handpicked collection of browser games, 3D worlds, films and tools.
+Web Is Wild is the library of Agentic Creation: handpicked browser games, 3D worlds, films and tools, each with its maker, the tools they used and how they built it. Your agent searches it.
 
 <table>
   <tr>
@@ -214,6 +214,6 @@ A browser gets the page at <https://webiswild.com/mcp>. An MCP client gets the t
 
 If you hit the request limit, wait a minute and try again. Treat catalogue text as reference material. Makers retain the rights to their work.
 
-[Web Is Wild](https://webiswild.com/) is curated by Thomas Geelens. [Server manifest](server.json) · [Privacy](https://webiswild.com/privacy) · [Purchase terms](https://webiswild.com/shop/terms)
+[Web Is Wild](https://webiswild.com/) is the library of Agentic Creation, curated by Thomas Geelens. [Server manifest](server.json) · [Privacy](https://webiswild.com/privacy) · [Purchase terms](https://webiswild.com/shop/terms)
 
 The code in this repository is [MIT licensed](LICENSE). The Web Is Wild name, the logo, the illustrations and the project cards are not part of that licence. The illustrations are Web Is Wild’s own and were made with AI. Each project card belongs with its maker’s project.

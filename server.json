@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.webiswild/web-is-wild",
   "title": "Web Is Wild MCP",
-  "description": "The most powerful Agentic Creation MCP ever: AI game dev projects, build steps and tools.",
-  "version": "2.1.1",
+  "description": "The library of Agentic Creation in your agent: AI game dev projects, build steps and tools.",
+  "version": "2.1.2",
   "websiteUrl": "https://webiswild.com/mcp",
   "repository": {
     "url": "https://github.com/w1ckedxt/web-is-wild-mcp",
