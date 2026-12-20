@@ -1,4 +1,4 @@
-[![The most powerful Agentic Creation MCP ever, powered by Web Is Wild](assets/webiswild-mcp.jpg)](https://webiswild.com/mcp)
+[![The most powerful Agentic Creation MCP ever, powered by Web Is Wild: a toolbox that opens onto a world of waterfalls, a mountain and a steam train](assets/web-is-wild-mcp-hero.jpg)](https://webiswild.com/mcp)
 
 # The most powerful Agentic Creation MCP ever
 
