@@ -2,7 +2,7 @@
 
 # The most powerful Agentic Creation MCP ever
 
-**Powered by [Web Is Wild](https://webiswild.com), [the library of Agentic Creation](https://webiswild.com/agentic-creation).** The AI game development MCP for Claude Code, Codex and Cursor: your coding agent finds real browser games, 3D worlds, films and tools by mood, game mechanic or camera move, and with Web Is Wild+ it gets every build step with its sources.
+**Powered by [Web Is Wild](https://webiswild.com), [the library of Agentic Creation](https://webiswild.com/agentic-creation).** One MCP for Claude Code, Codex, Cursor and any Streamable HTTP client: your coding agent finds real browser games, 3D worlds, films, interactive demos and creative web tools by mood, mechanic or camera move, each with its maker. With the Web Is Wild+ Founding Pass it also gets every build step with its sources.
 
 **[See it fix a real bug](https://webiswild.com/mcp#mcp-proof)** · [One line](#one-line) · [Connect an agent](#connect-an-agent) · [Web Is Wild+](#web-is-wild-plus) · [Run the example](#run-the-example)
 
@@ -158,9 +158,9 @@ Your agent chooses the search words it sends. Keep private information out of se
 
 ## Web Is Wild Plus
 
-[![Web Is Wild+. Top Tools in your editor.](assets/web-is-wild-plus.jpg)](https://webiswild.com/mcp#plus)
+[![Web Is Wild+. Top Tools in your editor.](assets/web-is-wild-plus.jpg)](https://webiswild.com/mcp#founding-pass)
 
-The free tools find projects. [Web Is Wild+](https://webiswild.com/mcp#plus) shows you how makers built them and helps you try the same techniques in your own project. It costs **EUR 2.99 a month**.
+The free tools find projects, and they stay free: no account, no card. [Web Is Wild+](https://webiswild.com/mcp#founding-pass) shows you how makers built them and helps you try the same techniques in your own project. The **Founding Pass is $29, once**: no subscription, access for as long as Web Is Wild+ exists, with an invoice from Stripe.
 
 ### Sign in
 

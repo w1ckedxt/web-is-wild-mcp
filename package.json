@@ -1,7 +1,7 @@
 {
   "name": "webiswild",
-  "version": "1.0.1",
-  "description": "The most powerful Agentic Creation MCP ever, powered by Web Is Wild. The AI game development MCP for Claude Code, Codex and Cursor, in one line: npx webiswild",
+  "version": "1.1.0",
+  "description": "The most powerful Agentic Creation MCP ever, powered by Web Is Wild: browser games, 3D worlds, films, interactive demos, build steps and creative web tools for Claude Code, Codex and Cursor, in one line: npx webiswild",
   "license": "MIT",
   "keywords": [
     "mcp",
@@ -25,7 +25,10 @@
     "threejs",
     "game-engine",
     "procedural-generation",
-    "shaders"
+    "shaders",
+    "3d-worlds",
+    "interactive-demos",
+    "creative-tools"
   ],
   "homepage": "https://webiswild.com/mcp",
   "repository": {
